@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm2Foreign - Premium Onion Exporter | V2 Ventures Unit</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #f9f9f9 0%, #e6f4e6 100%);
+        }
+        
+        .quality-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .onion-variety:hover {
+            transform: scale(1.05);
+        }
+        
+        .contact-form input:focus, 
+        .contact-form textarea:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px #4CAF50;
+        }
+        
+        .nav-link {
+            position: relative;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: #4CAF50;
+            bottom: 0;
+            left: 0;
+            transition: width 0.3s;
+        }
+        
+        .nav-link:hover:after {
+            width: 100%;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .tagline {
+            background: linear-gradient(90deg, #4CAF50 0%, #8BC34A 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="text-gray-700">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <!-- LOGO SPACE - REPLACE THE IMAGE SRC WITH YOUR LOGO -->
+                    <img src="YOUR_LOGO_URL_HERE" alt="Farm2Foreign Logo" class="h-10" />
+                    <div class="ml-2 text-xs text-gray-500 hidden md:block">A unit of V2 Ventures</div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="#home" class="nav-link px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-600">Home</a>
+                        <a href="#about" class="nav-link px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-600">About Us</a>
+                        <a href="#products" class="nav-link px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-600">Products</a>
+                        <a href="#quality" class="nav-link px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-600">Quality</a>
+                        <a href="#contact" class="nav-link px-3 py-2 text-sm font-medium text-gray-700 hover:text-green-600">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="lg:flex lg:items-center lg:justify-between">
+                <div class="flex-1 min-w-0">
+                    <h1 class="text-4xl font-extrabold text-gray-900 sm:text-5xl sm:tracking-tight lg:text-6xl">
+                        <span class="block">Premium Onion Exports</span>
+                        <span class="block text-green-600">From Farm to Foreign Markets</span>
+                    </h1>
+                    <div class="mt-6 text-2xl font-bold tagline">
+                        Sustainability Grown • Globally Known
+                    </div>
+                    <p class="mt-5 text-xl text-gray-500">
+                        V2 Ventures presents Farm2Foreign - Your trusted partner for quality onion exports worldwide.
+                    </p>
+                    <div class="mt-8 flex space-x-3">
+                        <a href="#contact" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-green-600 hover:bg-green-700">
+                            Get In Touch
+                        </a>
+                        <a href="#products" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-green-700 bg-green-100 hover:bg-green-200">
+                            Our Varieties
+                        </a>
+                    </div>
+                </div>
+                <div class="mt-10 lg:mt-0 lg:ml-8 lg:flex lg:items-center">
+                    <div class="relative floating">
+                        <div class="absolute -inset-2 rounded-lg bg-green-200 opacity-30 animate-pulse"></div>
+                        <div class="relative">
+                            <img src="https://placehold.co/500x400" alt="Freshly harvested onions arranged in wooden crates with farm background" class="rounded-lg shadow-xl" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-green-600 font-semibold tracking-wide uppercase">About Farm2Foreign</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Our Story
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    Connecting Indian farmers with global markets through quality onion exports.
+                </p>
+            </div>
+
+            <div class="mt-20">
+                <div class="space-y-10 md:space-y-0 md:grid md:grid-cols-2 md:gap-x-8 md:gap-y-10">
+                    <div class="relative">
+                        <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                            </svg>
+                        </div>
+                        <div class="ml-16">
+                            <h3 class="text-lg leading-6 font-medium text-gray-900">Who We Are</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Farm2Foreign is the onion export division of V2 Ventures, specializing in connecting Indian onion farmers with international markets. We handle the complete export process from sourcing to shipping.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <div class="ml-16">
+                            <h3 class="text-lg leading-6 font-medium text-gray-900">Our Mission</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                To provide global customers with India's best quality onions while ensuring fair prices for our farmers through direct market access and efficient supply chain management.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <div class="ml-16">
+                            <h3 class="text-lg leading-6 font-medium text-gray-900">Global Reach</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                We currently export to markets in the Middle East, Southeast Asia, Africa, and Europe, with expanding operations in North America and South America.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="relative">
+                        <div class="absolute flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                            </svg>
+                        </div>
+                        <div class="ml-16">
+                            <h3 class="text-lg leading-6 font-medium text-gray-900">Quality Assurance</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Every shipment undergoes rigorous quality checks to meet international standards including SPS requirements and specifications of importing countries.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-green-600 font-semibold tracking-wide uppercase">Our Products</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Onion Varieties We Export
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    Carefully selected varieties that meet international market demands.
+                </p>
+            </div>
+
+            <div class="mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                <div class="onion-variety pt-6 transition duration-500">
+                    <div class="flow-root bg-white rounded-lg px-6 pb-8 shadow-lg h-full">
+                        <div class="-mt-6">
+                            <div class="relative">
+                                <div class="absolute -inset-2 rounded-lg bg-orange-200 opacity-30"></div>
+                                <div class="relative">
+                                    <img src="https://placehold.co/300x200" alt="Red onions with deep red skin and white flesh, arranged neatly" class="rounded-lg shadow-lg mx-auto h-48 w-full object-cover" />
+                                </div>
+                            </div>
+                            <h3 class="mt-6 text-lg font-medium text-gray-900">Nashik Red Onions</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Known for their deep red color, strong flavor, and long shelf life. Popular in Middle Eastern and Southeast Asian markets. Size: 45-60mm.
+                            </p>
+                            <p class="mt-4 font-medium text-green-600">Available: Oct - Mar</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="onion-variety pt-6 transition duration-500">
+                    <div class="flow-root bg-white rounded-lg px-6 pb-8 shadow-lg h-full">
+                        <div class="-mt-6">
+                            <div class="relative">
+                                <div class="absolute -inset-2 rounded-lg bg-green-200 opacity-30"></div>
+                                <div class="relative">
+                                    <img src="https://placehold.co/300x200" alt="Light golden brown onions with white flesh, freshly harvested" class="rounded-lg shadow-lg mx-auto h-48 w-full object-cover" />
+                                </div>
+                            </div>
+                            <h3 class="mt-6 text-lg font-medium text-gray-900">Gujarat Pink Onions</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Mild flavor with golden-brown skin. Excellent for raw consumption and salads. Preferred in European markets. Size: 50-70mm.
+                            </p>
+                            <p class="mt-4 font-medium text-green-600">Available: Jan - Jun</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="onion-variety pt-6 transition duration-500">
+                    <div class="flow-root bg-white rounded-lg px-6 pb-8 shadow-lg h-full">
+                        <div class="-mt-6">
+                            <div class="relative">
+                                <div class="absolute -inset-2 rounded-lg bg-yellow-200 opacity-30"></div>
+                                <div class="relative">
+                                    <img src="https://placehold.co/300x200" alt="White onions with smooth skin and translucent white flesh" class="rounded-lg shadow-lg mx-auto h-48 w-full object-cover" />
+                                </div>
+                            </div>
+                            <h3 class="mt-6 text-lg font-medium text-gray-900">Maharashtra White Onions</h3>
+                            <p class="mt-2 text-base text-gray-500">
+                                Sweet and juicy with high sugar content. Ideal for grilling and caramelizing. Exported primarily to Japan and Korea. Size: 40-55mm.
+                            </p>
+                            <p class="mt-4 font-medium text-green-600">Available: Sep - Feb</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="#contact" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md shadow-sm text-white bg-green-600 hover:bg-green-700">
+                    Request Samples
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quality Section -->
+    <section id="quality" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-green-600 font-semibold tracking-wide uppercase">Our Process</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Quality Control & Export Process
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    Ensuring the best quality onions reach your market.
+                </p>
+            </div>
+
+            <div class="mt-16 grid grid-cols-1 gap-12 md:grid-cols-3">
+                <div class="quality-card transition duration-500">
+                    <div class="bg-gray-50 rounded-lg px-5 py-6 h-full">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white mx-auto">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                            </svg>
+                        </div>
+                        <h3 class="mt-3 text-lg font-medium text-gray-900 text-center">Farm Selection</h3>
+                        <p class="mt-2 text-base text-gray-500 text-center">
+                            We partner with selected farms that follow good agricultural practices and have consistent quality produce.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="quality-card transition duration-500">
+                    <div class="bg-gray-50 rounded-lg px-5 py-6 h-full">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white mx-auto">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
+                            </svg>
+                        </div>
+                        <h3 class="mt-3 text-lg font-medium text-gray-900 text-center">Sorting & Grading</h3>
+                        <p class="mt-2 text-base text-gray-500 text-center">
+                            Each onion is hand-sorted and graded according to international standards for size, color, and quality.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="quality-card transition duration-500">
+                    <div class="bg-gray-50 rounded-lg px-5 py-6 h-full">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white mx-auto">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z" />
+                            </svg>
+                        </div>
+                        <h3 class="mt-3 text-lg font-medium text-gray-900 text-center">Packaging</h3>
+                        <p class="mt-2 text-base text-gray-500 text-center">
+                            Customized packaging for different markets - mesh bags, cartons, or bulk packing as per importer requirements.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="quality-card transition duration-500">
+                    <div class="bg-gray-50 rounded-lg px-5 py-6 h-full">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white mx-auto">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                            </svg>
+                        </div>
+                        <h3 class="mt-3 text-lg font-medium text-gray-900 text-center">Quality Inspection</h3>
+                        <p class="mt-2 text-base text-gray-500 text-center">
+                            Multiple quality checks from farm to port to ensure compliance with destination country regulations.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="quality-card transition duration-500">
+                    <div class="bg-gray-50 rounded-lg px-5 py-6 h-full">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white mx-auto">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+                            </svg>
+                        </div>
+                        <h3 class="mt-3 text-lg font-medium text-gray-900 text-center">Cold Storage</h3>
+                        <p class="mt-2 text-base text-gray-500 text-center">
+                            Temperature-controlled storage facilities to maintain freshness before shipping.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="quality-card transition duration-500">
+                    <div class="bg-gray-50 rounded-lg px-5 py-6 h-full">
+                        <div class="flex items-center justify-center h-12 w-12 rounded-md bg-green-500 text-white mx-auto">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                            </svg>
+                        </div>
+                        <h3 class="mt-3 text-lg font-medium text-gray-900 text-center">Shipment</h3>
+                        <p class="mt-2 text-base text-gray-500 text-center">
+                            Reefer containers for temperature-sensitive shipments or ventilated containers as required.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability & Global Reach Section -->
+    <section class="py-20 bg-gradient-to-r from-green-600 to-green-800 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-green-200 font-semibold tracking-wide uppercase">Our Commitment</h2>
+                <p class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-white sm:text-4xl">
+                    Sustainably Grown, Globally Known
+                </p>
+                <p class="mt-4 max-w-2xl text-xl text-green-100 lg:mx-auto">
+                    Connecting ethical farming practices with international markets through pan-world exports
+                </p>
+            </div>
+
+            <div class="mt-16 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="text-center">
+                    <div class="text-4xl font-extrabold sm:text-5xl">200+</div>
+                    <div class="mt-2 text-lg font-medium">Farmers Partnered</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-extrabold sm:text-5xl">15+</div>
+                    <div class="mt-2 text-lg font-medium">Countries Served</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-extrabold sm:text-5xl">10,000+</div>
+                    <div class="mt-2 text-lg font-medium">Tons Annually</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-extrabold sm:text-5xl">98%</div>
+                    <div class="mt-2 text-lg font-medium">Quality Acceptance Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-base text-green-600 font-semibold tracking-wide uppercase">Contact Us</h2>
+                <p class="mt-2 text-3xl leading-8 font-extra
